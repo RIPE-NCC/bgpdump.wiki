@@ -1,0 +1,28 @@
+== Raw Data ==
+
+Sources of raw data that BGPdump can analyze.
+
+=== RIPE RIS ===
+
+https://www.ripe.net/analyse/internet-measurements/routing-information-service-ris/ris-raw-data
+
+=== RouteViews ===
+
+http://archive.routeviews.org/
+
+=== PCH ===
+
+https://www.pch.net/resources/Raw_Routing_Data/
+
+=== Isolario ===
+
+https://www.isolario.it/Isolario_MRT_data/
+
+=== Your own collector ===
+
+The following software can produce MRT files:
+* [[Zebra|https://www.gnu.org/software/zebra/]]
+* [[Quagga|https://www.quagga.net/]]
+* [[FRRouting|https://frrouting.org/]]
+* [[BIRD|https://bird.network.cz/]]
+* [[OpenBGPD|http://www.openbgpd.org/]]
