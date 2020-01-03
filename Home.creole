@@ -1,7 +1,7 @@
 == libBGPdump ==
 libbgpdump is a C library designed to help with analyzing dump files produced by Zebra/Quagga or MRT. The project is maintained by the RIPE NCC and the internet researcher community.
 
-Signup for a bitbucket account to contribute with bug reports, patches and the wiki.
+Signup for a GitHub account to contribute with bug reports, patches and the wiki.
 
 === Mailing List ===
 
