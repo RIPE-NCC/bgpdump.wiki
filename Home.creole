@@ -3,9 +3,6 @@ libbgpdump is a C library designed to help with analyzing dump files produced by
 
 Signup for a bitbucket account to contribute with bug reports, patches and the wiki.
 
-=== Table of Contents ===
-<<toc />>
-
 === Mailing List ===
 
 The <ris-users@ripe.net> mailing list is for discussion of RIS data and related tools, weekly reports and occasional public announcements. This includes everything related to libbgpdump.
