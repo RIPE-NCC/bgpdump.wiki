@@ -40,5 +40,5 @@ Libbgpdump was originally written by Dan Ardelean and the RIPE NCC took over mai
 
 === Links ===
 
-* [[https://jon.oberheide.org/pybgpdump/|PyBGPdump]] - A python wrapper around libbgpdump
-* [[https://metacpan.org/pod/Net::BGPdump|Net::BGPdump]] - A perl wrapper around libbgpdump
+* [[PyBGPdump|https://jon.oberheide.org/pybgpdump/]] - A python wrapper around libbgpdump
+* [[Net::BGPdump|https://metacpan.org/pod/Net::BGPdump]] - A perl wrapper around libbgpdump
