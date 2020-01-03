@@ -23,7 +23,7 @@ make
 
 === Supported Input Formats ===
 
-This format is described in the [[https://tools.ietf.org/html/rfc6396|RFC6396]].
+This format is described in the [[RFC6396|https://tools.ietf.org/html/rfc6396]].
 
 * MRT RIB dump
 * Zebra/Quagga format
