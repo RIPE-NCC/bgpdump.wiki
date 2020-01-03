@@ -43,7 +43,6 @@ MP_IPV6_WITHDRAW(), are provided to get them out.
 So if for IPv4 prefixes you did something like:
 
 {{{
-#!c
     for (i = 0; i < entry->body.zebra_message.announce_count; i++) {
         do_something_with_prefix(entry->body.zebra_message.announce[i]);
     }
@@ -52,7 +51,6 @@ So if for IPv4 prefixes you did something like:
 for IPv6 prefixes you would do this:
 
 {{{
-#!c
     struct mp_nlri *v6_announce;
     if(entry->attr->mp_info &&
        (v6_announce = MP_IPV6_ANNOUNCE(entry->attr->mp_info)) != NULL) {
