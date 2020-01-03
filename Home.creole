@@ -7,7 +7,7 @@ Signup for a GitHub account to contribute with bug reports, patches and the wiki
 
 The <ris-users@ripe.net> mailing list is for discussion of RIS data and related tools, weekly reports and occasional public announcements. This includes everything related to libbgpdump.
 
-Please submit bug reports and patches to the bitbucket issue tracker.
+Please submit bug reports and patches to the GitHub issue tracker.
 
 === Building ===
 
